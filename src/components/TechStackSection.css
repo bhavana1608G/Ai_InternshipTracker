@@ -1,0 +1,55 @@
+.techstack-section {
+  background: transparent;
+  border-top: var(--glass-border);
+  border-bottom: var(--glass-border);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+}
+
+.tech-item {
+  text-align: center;
+  padding: 24px;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: 12px;
+  box-shadow: var(--glass-shadow);
+  border: var(--glass-border);
+  transition: transform 0.2s;
+}
+
+.tech-item:hover {
+  transform: translateY(-4px);
+}
+
+.tech-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 0.875rem;
+  color: var(--white);
+}
+
+.react { background-color: #61dafb; color: #000; }
+.node { background-color: #339933; }
+.mongo { background-color: #47a248; }
+.adzuna { background-color: #1e293b; }
+
+.tech-item h4 {
+  margin-bottom: 12px;
+  font-size: 1.125rem;
+}
+
+.tech-item p {
+  font-size: 0.875rem;
+  color: var(--text-light);
+}

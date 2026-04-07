@@ -1,0 +1,265 @@
+.explore-section {
+  background: transparent;
+}
+
+.explore-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 32px auto;
+  width: 100%;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  min-height: 42px;
+  background: transparent;
+}
+
+.search-bar:hover {
+  background: transparent;
+  border-color: #333;
+}
+
+.search-bar .search-icon {
+  color: var(--text-light);
+  flex-shrink: 0;
+}
+
+.search-bar .search-input {
+  flex: 1;
+  min-width: 360px;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent !important;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  padding: 0 12px;
+  min-height: 36px;
+  height: 100%;
+}
+
+.search-bar .search-input::placeholder {
+  color: var(--text-light);
+}
+
+.search-btn {
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 120px;
+  min-height: 34px;
+  height: 100%;
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  margin-bottom: 24px;
+}
+
+.retry-btn {
+  background: none;
+  color: #dc2626;
+  text-decoration: underline;
+  margin-left: auto;
+}
+
+.loading-state,
+.empty-state {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.empty-state h3 {
+  color: var(--text-dark);
+  margin: 16px 0 8px 0;
+}
+
+.job-description {
+  margin-bottom: 16px;
+  color: var(--text-light);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.save-btn.saved {
+  color: var(--primary-color);
+  background-color: #f3e8ff;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+  padding: 20px;
+}
+
+.page-info {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.job-card {
+  border: 2px solid var(--border-color);
+  border-radius: 16px;
+  padding: 28px;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.15);
+  border-color: var(--primary-color);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.job-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.job-company {
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.save-btn {
+  background: none;
+  color: var(--text-light);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.save-btn:hover {
+  color: var(--primary-color);
+  background-color: #f3e8ff;
+}
+
+.job-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.job-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.job-tag {
+  background-color: #f1f5f9;
+  color: var(--text-dark);
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.apply-btn {
+  justify-content: center;
+}
+
+.tooltip-container {
+  position: relative;
+  cursor: help;
+}
+
+.tooltip {
+  visibility: hidden;
+  background-color: var(--text-dark);
+  color: var(--white);
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 4px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.tooltip-container:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-input-wrapper,
+  .location-input-wrapper {
+    width: 100%;
+  }
+}
